@@ -1,0 +1,11 @@
+150,500
+Platform: 150,550,150,20
+Platform: 400,550,150,20
+PatrolEnemy: 400,520,325,475
+MovingPlatform: 650,550,150,20,650,550,650,350,40
+Platform: 400,350,150,20
+PatrolEnemy: 400,320,325,475
+MovingPlatform: 150,350,150,20,150,350,150,150,40
+Platform: 400,150,150,20
+Coin: 400,100
+VictoryPlatform: 650,150,150,20

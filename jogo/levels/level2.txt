@@ -1,0 +1,18 @@
+50,500
+Platform: 50,550,100,20
+MovingPlatform: 200,550,100,20,200,550,600,550,75
+Platform: 750,500,100,20
+Platform: 500,425,150,20
+Platform: 250,350,150,20
+Platform: 750,350,100,20
+Coin: 750,320
+Platform: 50,425,100,20
+Coin: 50,395
+Platform: 500,275,125,20
+Platform: 50,275,100,20
+Powerup: 50,235,ExtraLife
+Platform: 250,200,150,20
+Checkpoint: 500,240
+Platform: 500,150,250,20
+ShootingEnemy: 625,120,375,625,125
+VictoryPlatform: 750,150,100,20

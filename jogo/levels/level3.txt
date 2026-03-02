@@ -1,0 +1,17 @@
+50,550
+Platform: 50,580,150,20
+Platform: 350,580,150,20
+Powerup: 350,550,DoubleJump
+Platform: 750,580,50,20
+Coin: 750,550
+Platform: 750,380,50,20
+Coin: 750,350
+Platform: 400,350,400,20
+Checkpoint: 400,315
+MovingPlatform: 50,475,150,20,50,475,50,250,50
+Platform: 350,250,150,20
+PatrolEnemy: 350,220,275,425
+Platform: 550,150,100,20
+Platform: 50,100,150,20
+Coin: 50,70
+VictoryPlatform: 750,100,100,20
